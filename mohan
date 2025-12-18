@@ -1,0 +1,13 @@
+Algorithms You Can Use
+
+You can try multiple ML algorithms:
+
+Logistic Regression (best baseline)
+
+Naive Bayes
+
+Support Vector Machine (SVM)
+
+Random Forest
+
+XGBoost (optional, stronger)
